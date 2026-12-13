@@ -1,7 +1,11 @@
 ## OBLUE MT6895 Project
+<div>
+  <img align="right" width="35%" src="https://github.com/oblue-mediatek-dev/.github/blob/master/profile/oblue-tank3-family.png" alt="8849 TANK 3 / TANK 3 PRO/ TANK 3S / SHARK" >
+</div>
+
 ### OBLUE is the creator and developer of Unihertz and 8849
-This organization contains repositories to build AOSP ROMs for 8849 TANK 3 / 8849 TANK 3 Pro (TANK3).
-![8849 TANK 3 / TANK 3 PRO/ TANK 3S / SHARK](https://github.com/oblue-mediatek-dev/.github/blob/master/profile/oblue-tank3-family.png "8849 TANK 3 / TANK 3 PRO/ TANK 3S / SHARK")
+
+This organization contains repositories to build AOSP ROMs for 8849 TANK 3 / 8849 TANK 3 Pro / 8849 TANK 3S / 8849 SHARK (TANK3).
 
 ## Required device specific repositories
 * [**Device Tree (TANK3)**](https://github.com/oblue-mediatek-dev/android_device_oblue_TANK3.git) (`android_device_oblue_TANK3`)
