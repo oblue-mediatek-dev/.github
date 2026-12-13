@@ -19,7 +19,7 @@ This organization contains repositories to build AOSP ROMs for 8849 TANK 3 / 884
 
 ## Required device specific repositories
 * [**Device Tree (TANK3)**](https://github.com/oblue-mediatek-dev/android_device_oblue_TANK3.git) (`android_device_oblue_TANK3`)
-* [**Firmware Tree (TANK3-firmware)**](https://github.com/oblue-mediatek-dev/android_device_oblue_TANK3-firmware.git) (`android_device_oblue_TANK3-firmware`)
+* [**Device Tree (mt6895-common)**](https://github.com/oblue-mediatek-dev/android_device_oblue_mt6895-common.git) (`android_device_oblue_mt6895-common`)
 * [**Kernel Tree (TANK3-kernel)**](https://github.com/oblue-mediatek-dev/android_device_oblue_TANK3-kernel.git) (`android_device_oblue_TANK3-kernel`)
 * [**Vendor Tree (TANK3)**](https://github.com/oblue-mediatek-dev/android_vendor_oblue_TANK3.git) (`android_vendor_oblue_TANK3`)
 
