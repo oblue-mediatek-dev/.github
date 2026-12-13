@@ -1,6 +1,6 @@
 ## OBLUE MT6895 Project
 <div>
-  <img align="right" width="35%" src="https://github.com/oblue-mediatek-dev/.github/blob/master/profile/oblue-tank3-family.png" alt="8849 TANK 3 / TANK 3 PRO/ TANK 3S / SHARK" >
+  <img align="center" width="80%" src="https://github.com/oblue-mediatek-dev/.github/blob/master/profile/tank3-family.png" alt="8849 TANK 3 / TANK 3 PRO/ TANK 3S / SHARK" >
 </div>
 
 ### OBLUE is the creator and developer of Unihertz and 8849
